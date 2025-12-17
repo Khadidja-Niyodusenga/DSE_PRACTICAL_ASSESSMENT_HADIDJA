@@ -1,0 +1,31 @@
+{
+  "name": "dse_practical_assessment_hadidja",
+  "version": "1.0.0",
+  "description": "nyabugogo smart complex system to control the parking management",
+  "homepage": "https://github.com/Khadidja-Niyodusenga/DSE_PRACTICAL_ASSESSMENT_HADIDJA#readme",
+  "bugs": {
+    "url": "https://github.com/Khadidja-Niyodusenga/DSE_PRACTICAL_ASSESSMENT_HADIDJA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khadidja-Niyodusenga/DSE_PRACTICAL_ASSESSMENT_HADIDJA.git"
+  },
+  "license": "ISC",
+  "author": "Hadidja",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start":"nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.16.0",
+    "nodemon": "^3.1.11"
+  }
+}
